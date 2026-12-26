@@ -16,9 +16,6 @@ class Minz_ModelArray {
 	 * Note: $array is always an array
 	 */
 	public function __construct(
-		/**
-		 * File name
-		 */
 		protected string $filename,
 	) {
 	}
